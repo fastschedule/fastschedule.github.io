@@ -283,6 +283,11 @@
                 ],
                 "H": [
                     {
+                        "name": "Seerah [ReSch]",
+                        "location": "C-401",
+                        "time": "11:30-12:50"
+                    },
+                    {
                         "name": "DLD",
                         "location": "C-401",
                         "time": "01:00-02:20"
@@ -479,7 +484,7 @@
                         "time": "01:00-02:20"
                     },
                     {
-                        "name": "App HCI",
+                        "name": "App HCI [Completed]",
                         "location": "C-407",
                         "time": "11:30-12:50"
                     }
@@ -1703,7 +1708,7 @@
                         "time": "10:00-11:20"
                     },
                     {
-                        "name": "App HCI",
+                        "name": "App HCI [Completed]",
                         "location": "C-402",
                         "time": "01:00-02:20"
                     },
@@ -3093,7 +3098,7 @@
             "2024": {
                 "D": [
                     {
-                        "name": "App HCI",
+                        "name": "App HCI [Completed]",
                         "location": "C-401",
                         "time": "11:30-12:50"
                     },
@@ -4108,11 +4113,6 @@
                         "time": "01:00-02:45"
                     },
                     {
-                        "name": "Func Eng Lab F2 [ReSch]",
-                        "location": "C-309",
-                        "time": "11:30-12:50"
-                    },
-                    {
                         "name": "PF [Tutorial]",
                         "location": "D-403",
                         "time": "02:30-03:50"
@@ -4167,11 +4167,6 @@
                         "name": "PF",
                         "location": "C-302",
                         "time": "10:00-11:20"
-                    },
-                    {
-                        "name": "Func Eng [ReSch]",
-                        "location": "C-302",
-                        "time": "11:30-12:50"
                     },
                     {
                         "name": "Ideology of Pak",
@@ -4394,28 +4389,6 @@
                 ]
             },
             "2025": {
-                "H": [
-                    {
-                        "name": "DLD [ReSch]",
-                        "location": "C-303",
-                        "time": "N/A"
-                    },
-                    {
-                        "name": "SDA",
-                        "location": "C-310",
-                        "time": "08:30-09:50"
-                    },
-                    {
-                        "name": "Data St",
-                        "location": "C-310",
-                        "time": "11:30-12:50"
-                    },
-                    {
-                        "name": "LA",
-                        "location": "C-310",
-                        "time": "01:00-02:20"
-                    }
-                ],
                 "E": [
                     {
                         "name": "Seerah",
@@ -4462,14 +4435,9 @@
                         "time": "11:30-12:50"
                     },
                     {
-                        "name": "SDA [Cancelled]",
+                        "name": "SDA",
                         "location": "C-311",
                         "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "SDA [ReSch]",
-                        "location": "C-311",
-                        "time": "02:30-03:50"
                     }
                 ],
                 "G": [
@@ -4486,6 +4454,23 @@
                     {
                         "name": "SDA",
                         "location": "C-309",
+                        "time": "01:00-02:20"
+                    }
+                ],
+                "H": [
+                    {
+                        "name": "SDA",
+                        "location": "C-310",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "Data St",
+                        "location": "C-310",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "C-310",
                         "time": "01:00-02:20"
                     }
                 ],
@@ -4622,14 +4607,9 @@
                         "time": "11:30-12:50"
                     },
                     {
-                        "name": "App HCI",
+                        "name": "App HCI [Completed]",
                         "location": "C-404",
                         "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "App HCI [ReSch]",
-                        "location": "C-110",
-                        "time": "10:00-11:20"
                     }
                 ],
                 "G": [
@@ -5112,16 +5092,6 @@
                         "name": "S/w Const",
                         "location": "C-605",
                         "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "AI Lab [ReSch]",
-                        "location": "C-605",
-                        "time": "02:30-05:15"
-                    },
-                    {
-                        "name": "AI Lab [ReSch]",
-                        "location": "Cyber (D-514)",
-                        "time": "02:30-05:15"
                     }
                 ],
                 "A": [
@@ -5293,11 +5263,6 @@
                         "name": "Prog for AI",
                         "location": "D-304",
                         "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "Data St Lab [ReSch]",
-                        "location": "IT Lab 4-GPU (D-203)",
-                        "time": "02:30-05:15"
                     }
                 ],
                 "B": [
@@ -5420,11 +5385,6 @@
                         "name": "DAV",
                         "location": "D-316",
                         "time": "02:30-03:50"
-                    },
-                    {
-                        "name": "DAV [ReSch]",
-                        "location": "D-316",
-                        "time": "03:55-05:15"
                     }
                 ]
             },
@@ -5434,11 +5394,6 @@
                         "name": "PF",
                         "location": "D-306",
                         "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "Func Eng Lab C2 [ReSch]",
-                        "location": "D-311",
-                        "time": "02:30-05:15"
                     },
                     {
                         "name": "Ideology of Pak",
@@ -5466,11 +5421,6 @@
                         "name": "Islamic",
                         "location": "D-312",
                         "time": "01:00-02:45"
-                    },
-                    {
-                        "name": "Func Eng Lab A2 [ReSch]",
-                        "location": "D-312",
-                        "time": "03:00-05:15"
                     }
                 ],
                 "B": [
@@ -5602,11 +5552,6 @@
                         "name": "AP",
                         "location": "C-302",
                         "time": "02:30-03:50"
-                    },
-                    {
-                        "name": "AP [ReSch]",
-                        "location": "C-302",
-                        "time": "03:55-05:15"
                     },
                     {
                         "name": "IICT Lab",
@@ -5955,15 +5900,6 @@
                         "time": "02:30-05:15"
                     }
                 ]
-            },
-            "2024": {
-                "A": [
-                    {
-                        "name": "S/w Const [ReSch]",
-                        "location": "C-305",
-                        "time": "10:00-11:20"
-                    }
-                ]
             }
         },
         "BS CY": {
@@ -5990,62 +5926,9 @@
                         "time": "08:30-11:20"
                     }
                 ]
-            },
-            "2024": {
-                "A": [
-                    {
-                        "name": "Web Prog [&B) ReSch]",
-                        "location": "C-305",
-                        "time": "11:30-12:50"
-                    }
-                ]
-            }
-        },
-        "BS CS": {
-            "2023": {
-                "A": [
-                    {
-                        "name": "MLOps [&B) ReSch LRC]",
-                        "location": "C-304",
-                        "time": "10:00-11:20"
-                    },
-                    {
-                        "name": "MLOps [&B) ReSch LRC]",
-                        "location": "C-304",
-                        "time": "11:30-12:50"
-                    },
-                    {
-                        "name": "MLOps [&B) ReSch LRC]",
-                        "location": "C-304",
-                        "time": "01:00-02:20"
-                    }
-                ]
             }
         },
         "BS AI": {
-            "2024": {
-                "C": [
-                    {
-                        "name": "ML Lab [ReSch]",
-                        "location": "IT Lab 2 (D-211)",
-                        "time": "08:30-11:20"
-                    }
-                ],
-                "B": [
-                    {
-                        "name": "ML Lab [ReSch]",
-                        "location": "IT Lab 2 (D-211)",
-                        "time": "11:30-02:20"
-                    }
-                ],
-                "A": [
-                    {
-                        "name": "ML Lab [ReSch]",
-                        "location": "IT Lab 2 (D-211)",
-                        "time": "02:30-05:15"
-                    }
-                ]
-            },
             "2026": {
                 "B": [
                     {
