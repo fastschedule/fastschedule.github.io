@@ -3004,11 +3004,6 @@
                         "time": "11:30-12:50"
                     },
                     {
-                        "name": "SDA [ReSch]",
-                        "location": "D-301",
-                        "time": "08:30-09:50"
-                    },
-                    {
                         "name": "DLD Lab",
                         "location": "B-Digital",
                         "time": "02:30-05:15"
@@ -3043,11 +3038,6 @@
                         "name": "Agentic AI",
                         "location": "C-305",
                         "time": "06:45-08:05"
-                    },
-                    {
-                        "name": "SMD",
-                        "location": "D-316",
-                        "time": "01:00-02:20"
                     },
                     {
                         "name": "Fund of SPM",
@@ -3161,24 +3151,34 @@
                 ]
             },
             "2024": {
-                "D": [
+                "A": [
                     {
-                        "name": "App HCI [Completed]",
-                        "location": "C-401",
-                        "time": "11:30-12:50"
+                        "name": "Algo [ReSch]",
+                        "location": "C-311",
+                        "time": "10:00-11:20"
                     },
                     {
                         "name": "Comp Arch",
-                        "location": "C-405",
-                        "time": "01:00-02:20"
+                        "location": "C-403",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "App HCI",
+                        "location": "C-403",
+                        "time": "11:30-12:50"
                     },
                     {
                         "name": "Comp Net",
-                        "location": "C-406",
-                        "time": "08:30-09:50"
+                        "location": "C-403",
+                        "time": "01:00-02:20"
                     }
                 ],
                 "B": [
+                    {
+                        "name": "Algo [ReSch]",
+                        "location": "C-311",
+                        "time": "11:30-12:50"
+                    },
                     {
                         "name": "App HCI",
                         "location": "C-402",
@@ -3195,21 +3195,26 @@
                         "time": "02:30-03:50"
                     }
                 ],
-                "A": [
+                "D": [
                     {
-                        "name": "Comp Arch",
-                        "location": "C-403",
-                        "time": "08:30-09:50"
-                    },
-                    {
-                        "name": "App HCI",
-                        "location": "C-403",
+                        "name": "App HCI [Completed]",
+                        "location": "C-401",
                         "time": "11:30-12:50"
                     },
                     {
-                        "name": "Comp Net",
-                        "location": "C-403",
+                        "name": "Comp Arch",
+                        "location": "C-405",
                         "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "Comp Net",
+                        "location": "C-406",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "C-407",
+                        "time": "10:00-11:20"
                     }
                 ],
                 "F": [
@@ -3591,6 +3596,64 @@
                     }
                 ]
             },
+            "2024": {
+                "A": [
+                    {
+                        "name": "Knowl Rep [ReSch]",
+                        "location": "D-302",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Algo",
+                        "location": "D-314",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "Comp Net",
+                        "location": "D-314",
+                        "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "Knowl Rep",
+                        "location": "D-315",
+                        "time": "08:30-09:50"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "Algo",
+                        "location": "D-312",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "TBW",
+                        "location": "D-312",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "ML Lab",
+                        "location": "C-Rawal 4 (C-512)",
+                        "time": "11:30-02:20"
+                    }
+                ],
+                "C": [
+                    {
+                        "name": "Algo",
+                        "location": "D-312",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "TBW",
+                        "location": "D-312",
+                        "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "Comp Net Lab",
+                        "location": "C-Rawal 4 (C-512)",
+                        "time": "08:30-11:20"
+                    }
+                ]
+            },
             "2025": {
                 "A": [
                     {
@@ -3709,59 +3772,6 @@
                         "name": "Project [(AI/DS)]",
                         "location": "IT Lab 4-GPU (D-203)",
                         "time": "08:30-11:20"
-                    }
-                ]
-            },
-            "2024": {
-                "B": [
-                    {
-                        "name": "Algo",
-                        "location": "D-312",
-                        "time": "08:30-09:50"
-                    },
-                    {
-                        "name": "TBW",
-                        "location": "D-312",
-                        "time": "10:00-11:20"
-                    },
-                    {
-                        "name": "ML Lab",
-                        "location": "C-Rawal 4 (C-512)",
-                        "time": "11:30-02:20"
-                    }
-                ],
-                "C": [
-                    {
-                        "name": "Algo",
-                        "location": "D-312",
-                        "time": "11:30-12:50"
-                    },
-                    {
-                        "name": "TBW",
-                        "location": "D-312",
-                        "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "Comp Net Lab",
-                        "location": "C-Rawal 4 (C-512)",
-                        "time": "08:30-11:20"
-                    }
-                ],
-                "A": [
-                    {
-                        "name": "Algo",
-                        "location": "D-314",
-                        "time": "11:30-12:50"
-                    },
-                    {
-                        "name": "Comp Net",
-                        "location": "D-314",
-                        "time": "01:00-02:20"
-                    },
-                    {
-                        "name": "Knowl Rep",
-                        "location": "D-315",
-                        "time": "08:30-09:50"
                     }
                 ]
             }
@@ -4249,6 +4259,11 @@
                         "time": "10:00-11:20"
                     },
                     {
+                        "name": "PF [ReSch]",
+                        "location": "C-302",
+                        "time": "11:30-12:50"
+                    },
+                    {
                         "name": "Ideology of Pak",
                         "location": "C-302",
                         "time": "01:00-02:45"
@@ -4311,7 +4326,7 @@
                     },
                     {
                         "name": "PF [Tutorial]",
-                        "location": "D-401",
+                        "location": "D-505",
                         "time": "01:00-02:20"
                     },
                     {
@@ -4540,6 +4555,11 @@
                         "name": "SDA",
                         "location": "C-311",
                         "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "SDA [ReSch]",
+                        "location": "D-405",
+                        "time": "02:30-03:50"
                     }
                 ],
                 "G": [
@@ -4958,6 +4978,11 @@
                         "name": "PPIT",
                         "location": "D-505",
                         "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "Project [22) ReSch]",
+                        "location": "Cyber (D-514)",
+                        "time": "08:30-11:20"
                     }
                 ],
                 "B": [
@@ -4970,13 +4995,6 @@
                         "name": "Info Assur",
                         "location": "D-506",
                         "time": "11:30-12:50"
-                    }
-                ],
-                "Electives": [
-                    {
-                        "name": "Project",
-                        "location": "Cyber (D-514)",
-                        "time": "08:30-11:20"
                     }
                 ]
             }
@@ -5007,6 +5025,11 @@
                 ],
                 "B": [
                     {
+                        "name": "Algo [ReSch]",
+                        "location": "C-408",
+                        "time": "01:00-02:20"
+                    },
+                    {
                         "name": "Knowl Rep",
                         "location": "D-305",
                         "time": "08:30-09:50"
@@ -5023,6 +5046,11 @@
                     }
                 ],
                 "C": [
+                    {
+                        "name": "Algo [ReSch]",
+                        "location": "C-602",
+                        "time": "08:30-09:50"
+                    },
                     {
                         "name": "Knowl Rep",
                         "location": "D-306",
@@ -5099,6 +5127,28 @@
                 ]
             },
             "2025": {
+                "B": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "D-303",
+                        "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "D-311",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "Pak Studies",
+                        "location": "D-402",
+                        "time": "08:30-10:15"
+                    },
+                    {
+                        "name": "Data St Lab",
+                        "location": "IT Lab 3 (D-213)",
+                        "time": "02:30-05:15"
+                    }
+                ],
                 "A": [
                     {
                         "name": "Pak Studies",
@@ -5140,23 +5190,6 @@
                     {
                         "name": "Prog for AI Lab [ReSch]",
                         "location": "IT Lab 4-GPU (D-203)",
-                        "time": "02:30-05:15"
-                    }
-                ],
-                "B": [
-                    {
-                        "name": "LA",
-                        "location": "D-311",
-                        "time": "11:30-12:50"
-                    },
-                    {
-                        "name": "Pak Studies",
-                        "location": "D-402",
-                        "time": "08:30-10:15"
-                    },
-                    {
-                        "name": "Data St Lab",
-                        "location": "IT Lab 3 (D-213)",
                         "time": "02:30-05:15"
                     }
                 ]
@@ -5480,7 +5513,7 @@
                         "time": "08:30-09:50"
                     },
                     {
-                        "name": "DAV",
+                        "name": "DAV [Completed Reserved]",
                         "location": "D-401",
                         "time": "11:30-12:50"
                     },
@@ -5502,7 +5535,7 @@
                         "time": "10:00-11:20"
                     },
                     {
-                        "name": "DAV",
+                        "name": "DAV [Completed]",
                         "location": "D-316",
                         "time": "02:30-03:50"
                     }
@@ -5643,7 +5676,7 @@
                     },
                     {
                         "name": "Business Research",
-                        "location": "D-401",
+                        "location": "D-316",
                         "time": "02:30-03:50"
                     }
                 ],
@@ -5741,6 +5774,15 @@
                         "time": "03:55-05:15"
                     }
                 ]
+            },
+            "2025": {
+                "A": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "D-305",
+                        "time": "10:00-12:50"
+                    }
+                ]
             }
         },
         "BS CY": {
@@ -5832,6 +5874,11 @@
                         "time": "11:30-12:50"
                     },
                     {
+                        "name": "Web Prog [ReSch]",
+                        "location": "C-311",
+                        "time": "02:30-03:50"
+                    },
+                    {
                         "name": "AI Lab",
                         "location": "Margala 1 (C-209)",
                         "time": "08:30-11:20"
@@ -5897,6 +5944,13 @@
                         "location": "D-302",
                         "time": "10:00-12:50"
                     }
+                ],
+                "Electives": [
+                    {
+                        "name": "Intro to DS Lab [(DS) ReSch]",
+                        "location": "IT Lab 4-GPU (D-203)",
+                        "time": "02:30-05:15"
+                    }
                 ]
             }
         },
@@ -5955,6 +6009,28 @@
                         "location": "C-310",
                         "time": "10:00-11:20"
                     }
+                ],
+                "A": [
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "D-302",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "D-302",
+                        "time": "03:55-05:15"
+                    },
+                    {
+                        "name": "Knowl Rep [ReSch]",
+                        "location": "D-304",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Knowl Rep [ReSch]",
+                        "location": "D-304",
+                        "time": "11:30-12:50"
+                    }
                 ]
             }
         },
@@ -5982,28 +6058,19 @@
                     }
                 ]
             },
-            "2025": {
-                "E": [
-                    {
-                        "name": "SDA [ReSch]",
-                        "location": "D-301",
-                        "time": "08:30-09:50"
-                    }
-                ]
-            },
             "2023": {
                 "G": [
                     {
                         "name": "App HCI [ReSch]",
                         "location": "D-304",
-                        "time": "10:00-11:20"
+                        "time": "02:30-03:50"
                     }
                 ],
                 "F": [
                     {
                         "name": "App HCI [ReSch]",
                         "location": "D-304",
-                        "time": "11:30-12:50"
+                        "time": "03:55-05:15"
                     }
                 ],
                 "Electives": [
@@ -6137,6 +6204,33 @@
                         "name": "Comp Net",
                         "location": "C-301",
                         "time": "11:30-12:50"
+                    }
+                ]
+            },
+            "2025": {
+                "E": [
+                    {
+                        "name": "SDA [ReSch]",
+                        "location": "C-302",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "SDA [ReSch]",
+                        "location": "C-302",
+                        "time": "N/A"
+                    }
+                ]
+            }
+        },
+        "BS AI": {
+            "2025": {
+                "B": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "C-302",
+                        "time": "08:30-09:50"
                     }
                 ]
             }
