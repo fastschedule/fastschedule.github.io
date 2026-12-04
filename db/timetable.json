@@ -691,6 +691,11 @@
                 ],
                 "C": [
                     {
+                        "name": "LA",
+                        "location": "C-304",
+                        "time": "10:00-11:20"
+                    },
+                    {
                         "name": "Pak Studies",
                         "location": "C-304",
                         "time": "11:30-01:15"
@@ -708,17 +713,43 @@
             }
         },
         "BS DS": {
+            "2026": {
+                "C": [
+                    {
+                        "name": "Seerah",
+                        "location": "C-305",
+                        "time": "01:00-02:20"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "Seerah",
+                        "location": "C-305",
+                        "time": "02:30-03:50"
+                    }
+                ]
+            },
             "2025": {
                 "B": [
                     {
                         "name": "LA",
-                        "location": "C-305",
-                        "time": "08:30-09:50"
+                        "location": "C-307",
+                        "time": "11:30-12:50"
                     },
                     {
                         "name": "LA",
-                        "location": "C-305",
-                        "time": "10:00-11:20"
+                        "location": "C-307",
+                        "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "C-307",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "C-307",
+                        "time": "03:55-05:15"
                     },
                     {
                         "name": "COAL Lab",
@@ -731,15 +762,6 @@
                         "name": "COAL Lab",
                         "location": "IT Lab 1 (D-210)",
                         "time": "08:30-11:20"
-                    }
-                ]
-            },
-            "2026": {
-                "A": [
-                    {
-                        "name": "Seerah",
-                        "location": "C-305",
-                        "time": "02:30-03:50"
                     }
                 ]
             }
