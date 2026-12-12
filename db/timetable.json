@@ -1,3 +1,645 @@
 {
+    "Friday": {
+        "BS SE": {
+            "2026": {
+                "E": [
+                    {
+                        "name": "Calculus",
+                        "location": "C-301",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "AP [Completed]",
+                        "location": "C-302",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "IICT Lab",
+                        "location": "IT Lab 2 (D-211)",
+                        "time": "10:00-12:45"
+                    }
+                ],
+                "D": [
+                    {
+                        "name": "Func Eng Lab D1 [ReSch]",
+                        "location": "D-301",
+                        "time": "02:30-05:15"
+                    }
+                ]
+            },
+            "2024": {
+                "Electives": [
+                    {
+                        "name": "TBW Seminar [(SE) (DS]",
+                        "location": "C-308",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "TBW Seminar [(SE) (DS]",
+                        "location": "C-308",
+                        "time": "03:55-05:15"
+                    }
+                ]
+            },
+            "2023": {
+                "A": [
+                    {
+                        "name": "Info Sec [ReSch]",
+                        "location": "D-303",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "Info Sec [ReSch]",
+                        "location": "D-303",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Info Sec [ReSch]",
+                        "location": "D-303",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "Info Sec [ReSch]",
+                        "location": "D-303",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "Info Sec [ReSch]",
+                        "location": "D-303",
+                        "time": "03:55-05:15"
+                    }
+                ]
+            },
+            "2025": {
+                "A": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "D-305",
+                        "time": "10:00-12:50"
+                    }
+                ]
+            }
+        },
+        "BS CY": {
+            "2026": {
+                "D": [
+                    {
+                        "name": "AP",
+                        "location": "C-301",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Calculus",
+                        "location": "C-301",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "PF Lab",
+                        "location": "Rawal 1 (C-509)",
+                        "time": "02:30-05:15"
+                    }
+                ],
+                "C": [
+                    {
+                        "name": "Ideology of Pak",
+                        "location": "C-301",
+                        "time": "02:00-03:45"
+                    },
+                    {
+                        "name": "PF",
+                        "location": "C-303",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "Calculus",
+                        "location": "C-303",
+                        "time": "10:00-11:20"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "AP [/Reserved PF(CY-B) ReSch]",
+                        "location": "C-302",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "PF Lab",
+                        "location": "IT Lab 1 (D-210)",
+                        "time": "10:00-12:45"
+                    },
+                    {
+                        "name": "Func Eng Lab B1",
+                        "location": "CALL-3 (A-308)",
+                        "time": "02:30-05:15"
+                    },
+                    {
+                        "name": "Func Eng Lab B2",
+                        "location": "Mehran-2 (A-306)",
+                        "time": "02:30-05:15"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "AP",
+                        "location": "C-302",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "IICT Lab",
+                        "location": "IT Lab 3 (D-213)",
+                        "time": "08:30-11:20"
+                    },
+                    {
+                        "name": "Func Eng Lab A1",
+                        "location": "CALL-1 (A-213)",
+                        "time": "02:30-05:15"
+                    },
+                    {
+                        "name": "Func Eng Lab A2",
+                        "location": "CALL-2 (A-214)",
+                        "time": "02:30-05:15"
+                    }
+                ]
+            },
+            "2024": {
+                "B": [
+                    {
+                        "name": "Web Prog",
+                        "location": "C-303",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "Web Prog [ReSch]",
+                        "location": "C-311",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "AI Lab",
+                        "location": "Margala 1 (C-209)",
+                        "time": "08:30-11:20"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "Web Prog",
+                        "location": "C-307",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "DB Lab",
+                        "location": "Cyber (D-514)",
+                        "time": "10:00-12:45"
+                    },
+                    {
+                        "name": "OS Lab",
+                        "location": "Cyber (D-514)",
+                        "time": "02:30-05:15"
+                    }
+                ]
+            }
+        },
+        "BS DS": {
+            "2026": {
+                "C": [
+                    {
+                        "name": "Calculus",
+                        "location": "C-304",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "Islamic",
+                        "location": "C-304",
+                        "time": "10:00-11:45"
+                    },
+                    {
+                        "name": "PF Lab",
+                        "location": "IT Lab 1 (D-210)",
+                        "time": "02:30-05:15"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "PF Lab [ReSch]",
+                        "location": "Margala 4 (C-212",
+                        "time": "02:30-05:15"
+                    }
+                ]
+            },
+            "2024": {
+                "Electives": [
+                    {
+                        "name": "TBW Seminar [(SE) (DS]",
+                        "location": "C-308",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "TBW Seminar [(SE) (DS]",
+                        "location": "C-308",
+                        "time": "03:55-05:15"
+                    }
+                ]
+            },
+            "2025": {
+                "B": [
+                    {
+                        "name": "Intro to DS Lab [ReSch]",
+                        "location": "D-302",
+                        "time": "10:00-12:50"
+                    }
+                ],
+                "Electives": [
+                    {
+                        "name": "Intro to DS Lab [(DS) ReSch]",
+                        "location": "IT Lab 4-GPU (D-203)",
+                        "time": "02:30-05:15"
+                    }
+                ]
+            }
+        },
+        "BS AI": {
+            "2026": {
+                "A": [
+                    {
+                        "name": "PF Lab [ReSch]",
+                        "location": "C-305",
+                        "time": "10:00-12:50"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "PF [ReSch]",
+                        "location": "C-309",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "PF",
+                        "location": "C-309",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Calculus",
+                        "location": "C-309",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "Islamic",
+                        "location": "C-309",
+                        "time": "02:30-04:15"
+                    }
+                ]
+            },
+            "2025": {
+                "A": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "C-305",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "COAL Lab [ReSch]",
+                        "location": "D-312",
+                        "time": "08:30-11:20"
+                    }
+                ],
+                "C": [
+                    {
+                        "name": "COAL Lab [ReSch]",
+                        "location": "IT Lab 2 (D-211)",
+                        "time": "02:30-05:15"
+                    }
+                ]
+            },
+            "2024": {
+                "B": [
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "C-310",
+                        "time": "08:30-09:50"
+                    }
+                ],
+                "C": [
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "C-310",
+                        "time": "10:00-11:20"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "D-302",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "D-302",
+                        "time": "03:55-05:15"
+                    },
+                    {
+                        "name": "Knowl Rep [ReSch]",
+                        "location": "D-304",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Knowl Rep [ReSch]",
+                        "location": "D-304",
+                        "time": "11:30-12:50"
+                    }
+                ]
+            }
+        },
+        "BS CS": {
+            "2023": {
+                "A": [
+                    {
+                        "name": "App HCI [ReSch]",
+                        "location": "C-307",
+                        "time": "10:00-11:20"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "App HCI [ReSch]",
+                        "location": "C-307",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "G": [
+                    {
+                        "name": "App HCI [ReSch]",
+                        "location": "D-304",
+                        "time": "02:30-03:50"
+                    }
+                ],
+                "F": [
+                    {
+                        "name": "App HCI [ReSch]",
+                        "location": "D-304",
+                        "time": "03:55-05:15"
+                    }
+                ],
+                "Electives": [
+                    {
+                        "name": "SMD Dec 04 ReSch",
+                        "location": "C-110",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "SMD Dec 04 ReSch",
+                        "location": "C-110",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "SMD Dec 04 ReSch",
+                        "location": "C-110",
+                        "time": "03:55-05:15"
+                    }
+                ]
+            },
+            "2026": {
+                "C": [
+                    {
+                        "name": "Ideology of Pak [ReSch]",
+                        "location": "C-310",
+                        "time": "02:30-04:15"
+                    }
+                ],
+                "H": [
+                    {
+                        "name": "Func Eng Lab H1 [ReSch]",
+                        "location": "D-301",
+                        "time": "10:00-12:50"
+                    }
+                ],
+                "D": [
+                    {
+                        "name": "IICT Lab [ReSch]",
+                        "location": "D-312",
+                        "time": "02:30-05:15"
+                    }
+                ],
+                "F": [
+                    {
+                        "name": "IICT Lab [ReSch]",
+                        "location": "D-313",
+                        "time": "02:30-05:15"
+                    },
+                    {
+                        "name": "PF Lab [ReSch]",
+                        "location": "IT Lab 4-GPU (D-203)",
+                        "time": "08:30-11:20"
+                    }
+                ]
+            },
+            "2025": {
+                "E": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "D-306",
+                        "time": "08:30-09:50"
+                    },
+                    {
+                        "name": "DLD [ReSch]",
+                        "location": "D-312",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "D-306",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Seerah [ReSch]",
+                        "location": "D-313",
+                        "time": "12:00-01:00"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "LA [ReSch]",
+                        "location": "D-306",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "F": [
+                    {
+                        "name": "Data St Lab [ReSch]",
+                        "location": "D-313",
+                        "time": "08:30-11:20"
+                    }
+                ]
+            }
+        }
+    },
+    "Monday (Dead Week)": {
+        "BS CS": {
+            "2024": {
+                "A": [
+                    {
+                        "name": "Comp Net",
+                        "location": "C-301",
+                        "time": "10:00-11:20"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "Comp Net",
+                        "location": "C-301",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "E": [
+                    {
+                        "name": "Comp Net [&G) - Optional]",
+                        "location": "C-303",
+                        "time": "01:00-02:20"
+                    }
+                ],
+                "D": [
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "C-309",
+                        "time": "12:00-02:00"
+                    }
+                ],
+                "C": [
+                    {
+                        "name": "TBW [ReSch]",
+                        "location": "C-309",
+                        "time": "02:00-04:00"
+                    }
+                ]
+            },
+            "2023": {
+                "A": [
+                    {
+                        "name": "Deep Learn",
+                        "location": "C-301",
+                        "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "Deep Learn",
+                        "location": "C-301",
+                        "time": "02:30-03:50"
+                    }
+                ]
+            },
+            "2025": {
+                "E": [
+                    {
+                        "name": "SDA",
+                        "location": "C-302",
+                        "time": "11:30-12:50"
+                    }
+                ],
+                "B": [
+                    {
+                        "name": "SDA",
+                        "location": "C-302",
+                        "time": "01:00-02:20"
+                    }
+                ]
+            },
+            "2026": {
+                "C": [
+                    {
+                        "name": "Seerah",
+                        "location": "C-305",
+                        "time": "03:55-05:15"
+                    }
+                ]
+            }
+        },
+        "BS AI": {
+            "2025": {
+                "B": [
+                    {
+                        "name": "LA",
+                        "location": "C-302",
+                        "time": "08:30-09:50"
+                    }
+                ],
+                "C": [
+                    {
+                        "name": "LA",
+                        "location": "C-304",
+                        "time": "10:00-11:20"
+                    },
+                    {
+                        "name": "Pak Studies",
+                        "location": "C-304",
+                        "time": "11:30-01:15"
+                    }
+                ]
+            },
+            "2026": {
+                "B": [
+                    {
+                        "name": "PF Lab [ReSch]",
+                        "location": "IT Lab 2 (D-211)",
+                        "time": "08:30-11:20"
+                    }
+                ]
+            }
+        },
+        "BS DS": {
+            "2026": {
+                "C": [
+                    {
+                        "name": "Seerah",
+                        "location": "C-305",
+                        "time": "01:00-02:20"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "Seerah",
+                        "location": "C-305",
+                        "time": "02:30-03:50"
+                    }
+                ]
+            },
+            "2025": {
+                "B": [
+                    {
+                        "name": "LA",
+                        "location": "C-307",
+                        "time": "11:30-12:50"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "C-307",
+                        "time": "01:00-02:20"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "C-307",
+                        "time": "02:30-03:50"
+                    },
+                    {
+                        "name": "LA",
+                        "location": "C-307",
+                        "time": "03:55-05:15"
+                    },
+                    {
+                        "name": "COAL Lab",
+                        "location": "IT Lab 1 (D-210)",
+                        "time": "11:30-02:20"
+                    }
+                ],
+                "A": [
+                    {
+                        "name": "COAL Lab",
+                        "location": "IT Lab 1 (D-210)",
+                        "time": "08:30-11:20"
+                    }
+                ]
+            }
+        }
+    },
     "Wednesday (Dead Week)": {}
 }
